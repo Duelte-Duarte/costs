@@ -1,0 +1,10 @@
+.projeto_container{
+    width: 100%;
+    padding: 2em;
+}
+
+.titlo_container{
+    display: flex;
+    margin-bottom: 2em;
+    justify-content: space-between;
+}

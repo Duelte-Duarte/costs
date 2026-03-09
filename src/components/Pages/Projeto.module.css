@@ -1,0 +1,49 @@
+.projeto_detalhes{
+    padding: 2em;
+    width: 100%;
+}
+
+.projeto_detalhes h1,
+.projeto_detalhes h2,
+.projeto_detalhes p {
+    margin-bottom: .5em;
+}
+
+.projeto_detalhes h1{
+    background-color: #333;
+    color: #ffbb33;
+    padding: .4em
+}
+
+.projeto_detalhes span{
+    font-weight: bold;
+}
+
+.detalhes_container,
+.service_form_container{
+    border-bottom: 1px solid #7a7a7a;
+    margin-bottom: 1.2em;
+    padding-bottom: 1.2em;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.btn{
+    background-color: #333;
+    color: #fff;
+    padding: 0.5em 1em;
+    text-decoration: none;
+    transition: .5s;
+    cursor: pointer;
+    height: 40px;
+    border: none;
+}
+
+.btn:hover{
+    color: #ffbb33;
+}
+
+.info {
+    width: 100%;
+}

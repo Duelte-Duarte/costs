@@ -1,0 +1,82 @@
+{
+  "projetos": [
+    {
+      "id": "257d",
+      "name": "AIRIELY LAUANE",
+      "budget": "5000000",
+      "category": {
+        "id": "1",
+        "name": "Infra"
+      },
+      "cost": 0,
+      "servicos": [],
+      "services": []
+    },
+    {
+      "id": "460a",
+      "name": "DUELTE GLEBCHEN DIAS BRASIL DUARTE",
+      "budget": "500000",
+      "category": {
+        "id": "3",
+        "name": "Design"
+      },
+      "cost": 2822,
+      "servicos": [],
+      "services": [
+        {
+          "cost": "600",
+          "name": "bomba",
+          "description": "faz o",
+          "id": "0f21b806-26b9-4222-9d90-6794029931af"
+        },
+        {
+          "name": "duelte",
+          "cost": "2222",
+          "description": "faz o l",
+          "id": "1e505732-60cf-4bf0-b476-eb306fc6a17e"
+        }
+      ]
+    },
+    {
+      "id": "f48a",
+      "name": "DUELTE GLEBCHEN DIAS BRASIL DUARTE",
+      "budget": "555555",
+      "category": {
+        "id": "1",
+        "name": "Infra"
+      },
+      "cost": 2233,
+      "servicos": [],
+      "services": [
+        {
+          "name": "DUELTE GLEBCHEN DIAS BRASIL DUARTE",
+          "cost": "2233",
+          "description": "paguei",
+          "id": "e22775e4-9dd9-4174-b1c1-65c1e5f90d40"
+        }
+      ]
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    },
+    {
+      "id": "5",
+      "name": "Construção"
+    }
+  ]
+}
